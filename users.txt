@@ -1,0 +1,3 @@
+Name: manav | Email: mv@gmail.com | Password: 123456
+Name: kl | Email: website123@gmail.com | Password: manav@123
+Name: hardik | Email: hr@gmail.com | Password: 123456

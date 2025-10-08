@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Laptops - TechCart</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      overflow-y: auto;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #343a40;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .top-buttons {
+      background-color: #000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .top-buttons button {
+      background-color: white;
+      color: black;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .top-buttons button:hover {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #007bff;
+    }
+
+    .product-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .product-card {
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.02);
+    }
+
+    .product-card img {
+      width: 200px;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .product-card h2 {
+      color: #343a40;
+      margin-bottom: 5px;
+    }
+
+    .product-card p {
+      margin: 5px 0;
+    }
+
+    .product-card ul {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .product-card a {
+      display: inline-block;
+      margin-top: 10px;
+      background-color: #007bff;
+      color: white;
+      padding: 8px 15px;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.2s;
+    }
+
+    .product-card a:hover {
+      background-color: #0056b3;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 30px;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 40px;
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>TechCart</header>
+
+  <div class="top-buttons">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='login.html'">Login</button>
+    <button onclick="location.href='register.html'">Register</button>
+    <button onclick="location.href='cart.html'">Cart</button>
+  </div>
+
+  <div class="container">
+    <h1>Laptops</h1>
+
+    <div class="product-list">
+      <!-- Laptop 1 -->
+      <div class="product-card">
+        <h2>HP Pavilion 15</h2>
+        <img src="download (6).jpeg" alt="HP Pavilion 15">
+        <p><strong>Price:</strong> ₹59,999</p>
+        <p><strong>Features:</strong></p>
+        <ul>
+          <li>15.6" FHD Display</li>
+          <li>Intel Core i5 12th Gen</li>
+          <li>512GB SSD, 16GB RAM</li>
+          <li>Intel Iris Xe Graphics</li>
+        </ul>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+
+      <!-- Laptop 2 -->
+      <div class="product-card">
+        <h2>Dell Inspiron 14</h2>
+        <img src="download (7).jpeg" alt="Dell Inspiron 14">
+        <p><strong>Price:</strong> ₹52,999</p>
+        <p><strong>Features:</strong></p>
+        <ul>
+          <li>14" FHD Display</li>
+          <li>Intel Core i5 11th Gen</li>
+          <li>8GB RAM, 512GB SSD</li>
+          <li>Intel UHD Graphics</li>
+        </ul>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+
+      <!-- Laptop 3 -->
+      <div class="product-card">
+        <h2>Lenovo IdeaPad Slim 3</h2>
+        <img src="download (8).jpeg" alt="Lenovo IdeaPad Slim 3">
+        <p><strong>Price:</strong> ₹45,999</p>
+        <p><strong>Features:</strong></p>
+        <ul>
+          <li>15.6" FHD Display</li>
+          <li>AMD Ryzen 5 5500U</li>
+          <li>8GB RAM, 512GB SSD</li>
+          <li>Windows 11</li>
+        </ul>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+
+      <!-- Laptop 4 -->
+      <div class="product-card">
+        <h2>ASUS VivoBook 16X</h2>
+        <img src="download (9).jpeg" alt="ASUS VivoBook 16X">
+        <p><strong>Price:</strong> ₹49,990</p>
+        <p><strong>Features:</strong></p>
+        <ul>
+          <li>16" WUXGA Display</li>
+          <li>AMD Ryzen 5 5600H</li>
+          <li>8GB RAM, 512GB SSD</li>
+          <li>Integrated Graphics</li>
+        </ul>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+  </div>
+
+  <footer>
+    &copy; 2025 TechCart. All rights reserved.
+  </footer>
+
+</body>
+</html>

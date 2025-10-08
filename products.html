@@ -1,0 +1,173 @@
+<html>
+<head>
+  <title>Mobiles - TechCart</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      overflow-y: auto;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #343a40;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .top-buttons {
+      background-color: #000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .top-buttons button {
+      background-color: white;
+      color: black;
+      border: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .top-buttons button:hover {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #007bff;
+    }
+
+    .product-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .product-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 15px;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.02);
+    }
+
+    .product-card img {
+      width: 150px;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .product-card a {
+      text-decoration: none;
+      color: #333;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .product-card a:hover {
+      color: #007bff;
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 30px;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 40px;
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>TechCart</header>
+
+  <div class="top-buttons">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='login.html'">Login</button>
+    <button onclick="location.href='about.html'">About us</button>
+    <button onclick="location.href='cart.html'">Cart</button>
+  </div>
+
+  <div class="container">
+    <h1>Mobile Phones</h1>
+
+    <div class="product-list">
+      <div class="product-card">
+        <img src="download.jpeg" alt="Redmi Note 13 Pro">
+        <a href="mobile1.html">Redmi Note 13 Pro</a>
+      </div>
+      <div class="product-card">
+        <img src="download (1).jpeg" alt="Samsung Galaxy M14">
+        <a href="mobile2.html">Samsung Galaxy M14</a>
+      </div>
+      <div class="product-card">
+        <img src="download (2).jpeg" alt="iPhone 14">
+        <a href="mobile3.html">iPhone 14</a>
+      </div>
+      <div class="product-card">
+        <img src="download (3).jpeg" alt="iphone 16">
+        <a href="mobile4.html">iphone 16</a>
+      </div>
+      <div class="product-card">
+        <img src="download (4).jpeg" alt="Motorola G73">
+        <a href="mobile5.html">Motorola G73</a>
+      </div>
+      <div class="product-card">
+        <img src="download (5).jpeg" alt="OnePlus Nord CE 3">
+        <a href="mobile6.html">OnePlus Nord CE 3</a>
+      </div>
+    </div>
+
+    <a class="back-link" href="index.html">← Back to Home</a>
+  </div>
+
+  <footer>
+    &copy; 2025 TechCart. All rights reserved.
+  </footer>
+
+</body>
+</html>

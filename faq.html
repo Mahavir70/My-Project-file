@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FAQs - Tech Cart</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Header styles */
+    header {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      position: relative;
+    }
+
+    .home-button {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .home-button a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .home-button a:hover {
+      text-decoration: underline;
+    }
+
+    .header-title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Image slider styles */
+    .slider {
+      width: 100%;
+      max-height: 300px;
+      overflow: hidden;
+      position: relative;
+      margin-top: 10px;
+    }
+
+    .slides {
+      display: flex;
+      width: 300%;
+      animation: slide 9s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: auto;
+    }
+
+    @keyframes slide {
+      0%   { transform: translateX(0); }
+      33%  { transform: translateX(-100%); }
+      66%  { transform: translateX(-200%); }
+      100% { transform: translateX(0); }
+    }
+
+    /* FAQ title */
+    h1 {
+      text-align: center;
+      color: #333;
+      margin: 30px 0 20px;
+    }
+
+    /* FAQ container */
+    .faq-container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    details {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px 20px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 18px;
+    }
+
+    summary:hover {
+      color: #007bff;
+    }
+
+    details[open] {
+      background-color: #f0f8ff;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="home-button">
+      <a href="index.html">Home</a>
+    </div>
+    <div class="header-title">Tech Cart</div>
+  </header>
+
+
+
+  <!-- FAQ Section -->
+  <h1>Frequently Asked Questions (FAQs)</h1>
+
+  <div class="faq-container">
+
+    <details>
+      <summary>What brands of laptops and mobiles do you sell?</summary>
+      <p>We offer top brands like Apple, Dell, HP, Lenovo, Samsung, Xiaomi, and more.</p>
+    </details>
+
+    <details>
+      <summary>Do your products come with a warranty?</summary>
+      <p>Yes, all laptops and mobiles come with the official manufacturer's warranty.</p>
+    </details>
+
+    <details>
+      <summary>Can I return or exchange a product?</summary>
+      <p>Yes, we have a 7-day return and exchange policy for unused and unopened items.</p>
+    </details>
+
+    <details>
+      <summary>What payment methods are accepted?</summary>
+      <p>We accept credit/debit cards, UPI, net banking, and cash on delivery (COD) in select areas.</p>
+    </details>
+
+    <details>
+      <summary>Do you offer EMI or installment options?</summary>
+      <p>Yes, EMI options are available on select credit cards and through our financing partners.</p>
+    </details>
+
+    <details>
+      <summary>How long does delivery take?</summary>
+      <p>Delivery typically takes 3-5 working days depending on your location.</p>
+    </details>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Tech Cart. All rights reserved.
+  </footer>
+
+</body>
+</html>
